@@ -1,5 +1,7 @@
-[Game Rules](#game-rules)
+# Game Rules
 
-[Objects](#objects)
+https://www.ultraboardgames.com/yahtzee/game-rules.php
 
-[Lessons learned](#lessons-learned)
+# Objects
+
+# Lessons learned
