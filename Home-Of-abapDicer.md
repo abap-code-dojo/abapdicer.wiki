@@ -1,3 +1,5 @@
-[Game Rules]
-[Objects]
-[Lessons learned]
+[Game Rules](#game-rules)
+
+[Objects](#objects)
+
+[Lessons learned](#lessons-learned)
