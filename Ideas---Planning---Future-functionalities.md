@@ -36,11 +36,11 @@
   * player definition
   * Statistics
   * competition
-  * security
-    * make sure that a startegy cannot cheat
-    * make sure that a strategy cannot produce inifinte loops
-    * check if you can disturb the game processing in the strategy
-    * Find more weak points of the framework
+* security
+  * make sure that a startegy cannot cheat
+  * make sure that a strategy cannot produce inifinte loops
+  * check if you can disturb the game processing in the strategy
+  * Find more weak points of the framework
 * check extensibility
   * use more dice
   * do more throws
